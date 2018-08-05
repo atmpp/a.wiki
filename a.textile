@@ -1,3 +1,4 @@
+<pre>
 Welcome to the a wiki!
 G5KhFzTpR0iFLUIQFelwRt6j0qws0r6+/Xodne063pLvngXD2LWvdMMK
 AATm1rRGAgAhARwAAAAQz1jM4MRssZVdABLhEJ5GiDwCujBIZGhXTeYrRvR9ZPzpMcndzbR+fzrF
@@ -798,3 +799,4 @@ rc+VDOwCGjtwyeDq1iLqYeYGh8AC7SIsJQL/WttpHk7w8xknbhDME1MS0sgbvOOtlIRLUVs49k3d
 ookoo498+UxSN/dk27H9l7lVFXxnQfQNH3Tx53EN3lwLKKNhYGbSamz/PXvgNOA2JHOPrgmJgT6h
 4Fe9qfIaH7YGh/JS5CPnKjpcztlIPqzPvDnbvfkT+wG0hvsUIQj0NqQs+wkTCI8Ln9uRr9V80luA
 dhJVTlGjFQ7TvPrzLxhUOFOWJTiZqtwh7jwXA77lBsVVLMAL8/m6tv7Cle3tdp9rgu1MJwtrPlz6
+</pre>
